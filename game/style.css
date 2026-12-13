@@ -1,0 +1,45 @@
+/* Wickdeep page shell: a dark stone room around the canvas, nothing else.
+   The game itself is drawn entirely on the canvas so screenshots show one
+   coherent scene; this file only frames it. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1100px 620px at 50% 30%, #1c2333 0%, #0b0e16 55%, #05070c 100%);
+  color: #cdbfa3;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 12px;
+}
+
+#game {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  border: 1px solid #3a3f52;
+  border-radius: 10px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.75),
+    0 0 90px rgba(255, 176, 72, 0.07);
+  background: #07090f;
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #8d94a8;
+  text-align: center;
+}
